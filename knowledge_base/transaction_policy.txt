@@ -1,0 +1,13 @@
+Title: Transaction Monitoring Policy
+Section: TM-404
+Content:
+All transactions are monitored daily through automated and manual systems designed to detect irregular patterns. Triggers include unusually large transfers, rapid succession of transactions, or activity linked to high-risk jurisdictions. The monitoring system generates alerts that must be reviewed within 48 hours by trained compliance officers.
+
+Employees investigating alerts must document the process in detail, including the rationale for clearing, escalating, or rejecting a transaction. Monthly summary reports of monitoring activity, including trends, exceptions, and resolved alerts, are submitted to senior management and the board’s risk committee.
+
+Escalation procedures for suspicious transactions are clearly defined, including mandatory timelines and reporting forms for regulatory authorities. Employees responsible for transaction monitoring must complete semi-annual training covering fraud detection, regulatory updates, and risk mitigation strategies.
+
+All monitoring logs, alert reports, and investigative documentation must be retained for a minimum of seven years to ensure audit readiness and compliance. Continuous improvement of monitoring processes is required, including incorporating lessons learned from past alerts and regulatory guidance.
+Category: Operations
+Version: 1.1
+Created_At: 2025-09-18

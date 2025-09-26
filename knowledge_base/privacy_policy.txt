@@ -1,0 +1,13 @@
+Title: Data Privacy Policy
+Section: DP-303
+Content:
+Customer data must be encrypted both at rest and in transit using bank-approved encryption standards. Access is restricted to authorized personnel only, and all access must be logged for auditing purposes. Employees handling sensitive data are required to complete annual privacy and cybersecurity training.
+
+Regular audits will ensure compliance with GDPR, local privacy laws, and internal data protection policies. Any data breach must be reported to the Data Protection Officer within 24 hours, with immediate mitigation steps including containment, assessment, and notification to affected parties.
+
+Third-party vendors accessing customer data must sign binding data protection agreements and comply with bank security standards. Data retention policies mandate that records are kept for the legally required duration and securely deleted thereafter.
+
+Employees must follow procedures for secure data handling, including proper use of passwords, secure communication channels, and secure disposal of sensitive documents. Any unauthorized access, sharing, or misuse of customer data will result in disciplinary action, including possible termination and legal action. Privacy compliance is a critical responsibility for all staff to protect the bank and its customers.
+Category: Operations
+Version: 2.1
+Created_At: 2025-09-22

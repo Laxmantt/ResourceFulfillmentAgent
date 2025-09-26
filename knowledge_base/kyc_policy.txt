@@ -1,0 +1,13 @@
+Title: Know Your Customer Policy
+Section: KYC-202
+Content:
+All customers must provide valid, government-issued identification before opening accounts. For high-risk clients, additional documentation may be required, including proof of address, source of funds statements, and information about beneficial owners. Politically Exposed Persons (PEPs) must undergo enhanced scrutiny and monitoring. All documentation must be digitized, encrypted, and securely stored in compliance with internal and regulatory data retention standards.
+
+Customer risk profiles must be created at account opening and reviewed annually. Significant changes in behavior, such as unusual transactions or sudden increases in activity, must trigger alerts for further review. Employees are required to document all actions and escalate issues according to internal procedures.
+
+Compliance officers are responsible for periodic reviews of KYC adherence. Any deviations or errors must be reported immediately. Employees must complete quarterly training that covers updates to regulations, red flags for financial crimes, and proper recordkeeping. This policy ensures regulatory compliance, reduces exposure to financial crimes, and maintains the integrity of banking operations.
+
+High-risk accounts require enhanced monitoring, including more frequent transaction reviews, deeper investigation of anomalies, and reporting of suspicious activity to relevant authorities. Documentation of all KYC processes must be complete and auditable at all times, supporting regulatory examinations and internal audits.
+Category: Compliance
+Version: 1.2
+Created_At: 2025-09-20
